@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS videos (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  title TEXT NOT NULL,
+  youtube_id TEXT NOT NULL,
+  created_at TEXT NOT NULL
+);
