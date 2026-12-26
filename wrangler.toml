@@ -5,4 +5,4 @@ pages_build_output_dir = "./public"
 [[d1_databases]]
 binding = "DB"
 database_name = "ritamx-video-hub"
-database_id = "PASTE_YOUR_D1_DATABASE_ID_HERE"
+database_id = "565df043-5e1e-48b2-8db8-1a86b9ca75bf"
